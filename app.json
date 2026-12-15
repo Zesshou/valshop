@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Z3-shop",
+    "slug": "valoshop",
+    "version": "1.0.1",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0F1923",
+    "platforms": [
+      "android"
+    ],
+    "android": {
+      "package": "com.adrian.valoshop",
+      "adaptiveIcon": {
+        "backgroundColor": "#0F1923",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "737fabb2-08cc-41bf-b3cf-2d7a9c210d51"
+      }
+    }
+  }
+}
