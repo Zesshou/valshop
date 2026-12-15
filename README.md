@@ -31,3 +31,12 @@ Change `SHARD` in `App.js` to your region (default: eu) (`na`, `ap`, `kr`,`eu`).
 Not affiliated with Riot games.
 Uses unofficial endpoints that could stop working at any time.
 Use at your own risk.
+
+## Screenshots
+
+<p>
+  <img src="screenshots/shop.png" width="250" />
+  <img src="screenshots/nightmarket.png" width="250" />
+  <img src="screenshots/favourited.png" width="250" />
+    <img src="screenshots/wishlist.png" width="250" />
+</p>
