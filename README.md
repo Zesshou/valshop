@@ -37,6 +37,7 @@ Use at your own risk.
 <p>
   <img src="screenshots/shop.png" width="250" />
   <img src="screenshots/nightmarket.png" width="250" />
-  <img src="screenshots/favourited.png" width="250" />
     <img src="screenshots/wishlist.png" width="250" />
+  <img src="screenshots/favourited.png" width="250" />
+
 </p>
